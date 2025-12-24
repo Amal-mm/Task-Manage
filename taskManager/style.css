@@ -1,0 +1,346 @@
+﻿body {
+    font-family: 'Arial', sans-serif;
+    background-color: white; /* لون الخلفية مشابه للصورة */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: white;
+    width: 100%; /* جعل العرض يتناسب مع الصفحة */
+    display: flex;
+    justify-content: center;
+    margin: 5px auto;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* جعل Radio Buttons أفقيًا */
+.radio-group {
+    display: flex;
+    gap: 15px; /* المسافة بين الخيارات */
+    align-items: center;
+}
+
+    .radio-group label {
+        display: flex;
+        align-items: center;
+        gap: 5px; /* مسافة بين الزر والنص */
+    }
+
+h1, h2 {
+    font-size: 24px;
+    color:black;
+    font:bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+}
+
+ textarea,input ,select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+
+
+ 
+
+
+
+
+button, .aspNetButton {
+    background-color:beige;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  
+}
+
+    button:hover, .aspNetButton:hover {
+        background-color:antiquewhite;
+    }
+
+asp:GridView {
+    width: 100%;
+    margin-top: 15px;
+    border: 1px solid #ddd;
+}
+
+    asp:GridView th {
+        background-color: #007bff;
+        color: white;
+        padding: 10px;
+    }
+
+    asp:GridView td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* تقليل ارتفاع شريط التنقل */
+nav {
+    background-color: #333;
+    padding: 5px 20px; /* تقليل التباعد العلوي والسفلي */
+    height: 40px; /* تقليل الارتفاع */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    /* ضبط حجم الخط داخل الناف بار */
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 14px; /* تصغير الخط */
+    }
+
+    /* تنسيق اسم التطبيق */
+    nav .logo {
+        font-size: 16px;
+        font-weight: bold;
+        color: white;
+    }
+
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* لتوسيط المحتوى أفقيًا */
+    justify-content: center; /* لتوسيط المحتوى عموديًا */
+    height: 100vh; /* لجعل العنصر يأخذ ارتفاع الصفحة بالكامل */
+    text-align: center; /* لتوسيط النص داخل العنصر */
+    font-size: 1.5em; /* حجم الخط كبير */
+    padding: 20px; /* إضافة بعض المساحة الداخلية */
+    background-color: #f9f9f9; /* لون خلفية خفيف */
+}
+
+    .welcome-container h1 {
+        font-size: 2.5em; /* حجم خط أكبر للعنوان */
+        margin-bottom: 20px; /* مسافة أسفل العنوان */
+    }
+
+    .welcome-container p {
+        font-size: 1.2em; /* حجم خط مناسب للنص */
+        margin-bottom: 20px; /* مسافة أسفل الفقرات */
+    }
+
+.welcome-image {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px; /* زوايا مدورة للصورة */
+}
+
+button, .aspNetButton {
+    background-color:azure; /* اللون الأساسي للزر */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* إضافة تأثير انتقال سلس */
+}
+
+    button:hover, .aspNetButton:hover {
+        background-color: antiquewhite; /* اللون عند وضع الماوس فوقه */
+    }
+
+/* تنسيق عام لجميع الأزرار */
+.custom-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+    /* تأثير عند تحريك الماوس فوق الزر */
+    .custom-button:hover {
+        transform: scale(1.05); /* تكبير الزر قليلاً */
+    }
+
+/* تنسيق زر Submit */
+.submit-button {
+    background-color: #28a745; /* لون أخضر */
+}
+
+    .submit-button:hover {
+        background-color: #218838; /* لون أخضر غامق */
+    }
+
+/* تنسيق زر Update */
+.update-button {
+    background-color: #17a2b8; /* لون أزرق فاتح */
+}
+
+    .update-button:hover {
+        background-color: #138496; /* لون أزرق غامق */
+    }
+
+/* تنسيق زر Get Data */
+.getdata-button {
+    background-color: #ffc107; /* لون أصفر */
+    color: black; /* لون النص أسود */
+}
+
+    .getdata-button:hover {
+        background-color: #e0a800; /* لون أصفر غامق */
+    }
+
+/* تنسيق زر Clear */
+.clear-button {
+    background-color: #6c757d; /* لون رمادي */
+}
+
+    .clear-button:hover {
+        background-color: #5a6268; /* لون رمادي غامق */
+    }
+
+/* تنسيق زر Delete */
+.delete-button {
+    background-color: #dc3545; /* لون أحمر */
+}
+
+    .delete-button:hover {
+        background-color: #c82333; /* لون أحمر غامق */
+    }
+
+/* تنسيق زر Export to Excel */
+.export-button {
+    background-color: #007bff; /* لون أزرق */
+}
+
+    .export-button:hover {
+        background-color: #0056b3; /* لون أزرق غامق */
+    }
+
+<style >
+/* تحسين شكل الجدول بالكامل */
+#MainContent_gvGetTaskInfo {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* تنسيق رأس الجدول */
+#MainContent_gvGetTaskInfo th {
+    background-color:aliceblue;
+    color: black; /* تغيير لون النص إلى الأسود */
+    font-size: 16px;
+    font-weight: bold; /* جعل الخط عريضًا */
+    padding: 12px;
+    text-align: center;
+    border-bottom: 3px solid #0056b3;
+}
+
+/* تنسيق صفوف الجدول */
+#MainContent_gvGetTaskInfo td {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s;
+}
+
+/* تأثير التمرير على الصفوف */
+#MainContent_gvGetTaskInfo tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* تنسيق زر التحديث داخل الجدول */
+#MainContent_gvGetTaskInfo .lnkupdate {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    /* تأثير عند التمرير على زر التحديث */
+    #MainContent_gvGetTaskInfo .lnkupdate:hover {
+        text-decoration: underline;
+        color: #0056b3;
+    }
+
+/* تناوب الألوان بين الصفوف */
+#MainContent_gvGetTaskInfo tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* تنسيق العنصر النشط */
+#MainContent_gvGetTaskInfo tr:active {
+    background-color: #e3f2fd;
+}
+
+</style >
+
+<style >
+/* تنسيق شريط التنقل */
+.navbar {
+    background-color: #222; /* لون الخلفية */
+    border-bottom: 3px solid #007BFF; /* خط سفلي */
+}
+
+/* تنسيق الروابط داخل القائمة */
+.navbar-nav > li > a {
+    font-size: 18px; /* تكبير حجم الخط */
+    font-weight: bold; /* جعل الخط عريضًا */
+     /* تغيير لون النص إلى الأبيض */
+    padding: 15px 20px; /* تعديل الهوامش الداخلية */
+    text-transform: uppercase; /* جعل النص بأحرف كبيرة */
+}
+
+/* محاذاة القائمة إلى اليمين */
+.navbar-nav {
+    float: right !important;
+}
+
+    /* تأثير عند تمرير الفأرة */
+    .navbar-nav > li > a:hover {
+        background-color: blue; /* تغيير لون الخلفية عند التمرير */
+        color: #007BFF !important;
+    }
+
+/* تكبير خط اسم الموقع */
+.navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+    /* تأثير عند تمرير الفأرة على اسم الموقع */
+    .navbar-brand:hover {
+        color: #007BFF !important;
+    }
+
+</style >
+
+
+
+
+
+
